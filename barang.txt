@@ -1,0 +1,6 @@
+BRG001|Beras Premium 5kg|Sembako|60000|68000|33|10|1
+BRG002|Minyak Goreng 1L|Sembako|13000|18000|13|8|1
+BRG003|Indomie Goreng|Makanan|2800|3500|45|30|1
+BRG004|Teh Botol 450ml|Minuman|3500|5000|14|12|1
+BRG005|Sabun Mandi|Kebutuhan Rumah|3000|4500|14|10|1
+BRG006|Telur|Sembako|1000|1500|40|10|1
